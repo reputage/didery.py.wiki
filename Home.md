@@ -1,6 +1,8 @@
 Welcome to the didery.py wiki!
 
 Config File layout:
+
+```
 {
 	"servers": [],
 	"current_sk":"",
@@ -9,3 +11,4 @@ Config File layout:
 	"rotation_vk":"",  //optional
 	"consensus": 50    //optional
 }
+```
