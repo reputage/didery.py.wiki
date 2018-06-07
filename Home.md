@@ -9,6 +9,6 @@ Config File layout:
 	"current_vk":"",
 	"rotation_sk":"",  //optional for inception event
 	"rotation_vk":"",  //optional for inception event
-	"consensus": 50    //optional non retrieval requests
+	"consensus": 50    //optional for non retrieval requests
 }
 ```
