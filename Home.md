@@ -7,8 +7,8 @@ Config File layout:
 	"servers": [],
 	"current_sk":"",
 	"current_vk":"",
-	"rotation_sk":"",  //optional
-	"rotation_vk":"",  //optional
-	"consensus": 50    //optional
+	"rotation_sk":"",  //optional for inception event
+	"rotation_vk":"",  //optional for inception event
+	"consensus": 50    //optional non retrieval requests
 }
 ```
